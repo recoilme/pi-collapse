@@ -1,0 +1,35 @@
+{
+  "name": "pi-collapse",
+  "version": "0.1.0",
+  "description": "pi: прошлые ответы ассистента свёрнуты до N строк, последний — целиком",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/recoilme/pi-collapse.git"
+  },
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["pi-package", "pi-extension", "collapse", "transcript", "tui"],
+  "engines": {
+    "node": ">=22"
+  },
+  "files": ["extensions/", "README.md"],
+  "pi": {
+    "extensions": ["./extensions/collapse.ts"]
+  },
+  "scripts": {
+    "smoke": "node --experimental-strip-types scripts/smoke.mjs",
+    "typecheck": "tsc -p ."
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.10.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
+  }
+}
